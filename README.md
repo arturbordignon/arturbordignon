@@ -17,7 +17,7 @@ Guaporé, Rio Grande do Sul, Brazil (GMT-3)
 I build web systems and keep them running. Today I work on an e-commerce platform used by more than 500 stores, where I use PHP in the backend, JavaScript in the frontend and PostgreSQL for the queries behind it. Outside of work I build and operate my own products, including the servers they run on.
 
 - 📫 [arturbordignon6@gmail.com](mailto:arturbordignon6@gmail.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/artur-enderle-bordignon/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/arturbordignon/)
 - 🗣️ Portuguese (native), English (professional, B2/C1)
 
 ---
