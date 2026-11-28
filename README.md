@@ -71,7 +71,7 @@ Guaporé, Rio Grande do Sul, Brasil (GMT-3)
 Crio sistemas web e mantenho eles no ar. Hoje trabalho em uma plataforma de e-commerce usada por mais de 500 lojas, onde utilizo PHP no backend, JavaScript no front e as consultas no PostgreSQL. Fora do trabalho construo e opero meus próprios produtos, incluindo os servidores em que eles rodam.
 
 - 📫 [arturbordignon6@gmail.com](mailto:arturbordignon6@gmail.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/artur-enderle-bordignon/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/arturbordignon/)
 - 🗣️ Português (nativo), Inglês (profissional, B2/C1)
 
 ---
